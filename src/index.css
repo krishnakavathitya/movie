@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+section {
+  transition: background-image 1s ease-in-out, opacity 0.5s ease-in;
+}
+section:hover {
+  filter: brightness(1) scale(1.02);
+}
